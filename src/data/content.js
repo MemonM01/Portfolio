@@ -100,6 +100,13 @@ export const PROJECTS = [
     demo: "https://www.uolpaksoc.co.uk"
   },
   {
+    title: "Your FM (Durhack 2026)",
+    description:
+      "Built at DurHack 2026 in a team of three. Your FM is a personalised radio show hosted by Mara, an AI DJ with a real voice. Hit Talk and ask for what you want in your own words, follow your drive on the map, or share a room with friends. I integrated ElevenLabs for Mara's voice and built out the LLM side with Gemini and Groq so it understands what people actually mean instead of needing fixed commands",
+    stack: ["Next.js", "TypeScript", "ElevenLabs", "Gemini", "Groq", "Supabase"],
+    link: "https://devpost.com/software/your-fm?ref_content=user-portfolio&ref_feature=in_progress",
+  },
+  {
     title: "Tutor4U",
     description:
       "A tutoring platform I designed and built to connect students to me. Clean layout, simple booking flow.",
@@ -121,6 +128,12 @@ export const PROJECTS = [
     stack: ["Unity", "C#", "OOP"],
     link: "https://github.com/MemonM01/Shafay-Memon-NEA",
     writeup: "/writeups/nea-game.pdf",
+  },
+  {
+    title: "Distributed MicroBit Sensor Network",
+    description:
+      "A network of MicroBits set up to capture environmental data reliably, with a modular hardware-and-software workflow and proper unit testing behind it. Readings flow into a real-time pipeline built with Pandas and Matplotlib for visual insights.",
+    stack: ["Python", "MicroBit", "Pandas", "Matplotlib"],
   },
   {
     title: "Tetris",
@@ -145,11 +158,5 @@ export const PROJECTS = [
     stack: ["HTML", "CSS", "JavaScript"],
     link: "https://github.com/MemonM01/Weather",
     demo: "https://weather-peach-nine-28.vercel.app",
-  },
-  {
-    title: "Distributed MicroBit Sensor Network",
-    description:
-      "A network of MicroBits set up to capture environmental data reliably, with a modular hardware-and-software workflow and proper unit testing behind it. Readings flow into a real-time pipeline built with Pandas and Matplotlib for visual insights.",
-    stack: ["Python", "MicroBit", "Pandas", "Matplotlib"],
   },
 ];
