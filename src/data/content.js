@@ -40,7 +40,7 @@ export const EXPERIENCE = [
   },
   {
     type: "Goal",
-    title: "Software Engineering Internship",
+    title: "Software Engineering Placement",
     place: "Seeking opportunities",
     period: "2027 – 2028",
     description:
